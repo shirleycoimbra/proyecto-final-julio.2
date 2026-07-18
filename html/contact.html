@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contacto - Shirley Coimbra Fotografía</title>
+        <meta name="description" content="¿Tienes una idea en mente? Ponte en contacto conmigo para sesiones fotográficas en interiores o exteriores y adaptemos un presupuesto para ti.">
+        <link rel="stylesheet" href="/css/index.css">
+        <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Dancing+Script:wght@400..700&family=Great+Vibes&family=Pochaevsk&family=Satisfy&family=Smooch+Sans:wght@100..900&display=swap" rel="stylesheet">
+        <script defer src="/js/index.js"></script>
+    </head>
+<body>
+    <!-- === MENÚ DE NAVEGACIÓN === -->
+    <header>
+        <div class="encabezado" id="encabezado">
+            <button title="Abrir menú de navegación" class="abrir-menu" id="abrir">☰</button>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="/index.html" title="Ir al inicio">Inicio</a></li>
+                    <li><a href="/html/aboutme.html" title="Sobre mí">About me</a></li>
+                    <li class="dropdown">
+                        <a href="/html/photos.html" class="dropbtn" title="Ver galería">Photos</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="/html/retratos.html" title="Sección Retratos">Retratos</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="/html/price.html" title="Ver precios">Price</a></li>
+                    <li><a href="/html/contact.html" title="Página de contacto activo">Contact me</a></li>
+                </ul>
+            </nav>
+            <button title="Cerrar menú de navegación" class="cerrar" id="cerrar">X</button>
+        </div>
+    </header>
+    
+    <!-- === SECCIÓN DE CONTACTO === -->
+    <main class="contact-page">
+        <!-- Contenedor del Formulario -->
+        <section class="form-container">
+            <form action="/enviar-formulario" method="POST" enctype="multipart/form-data">
+                <div class="formulario">
+                    <h2>Contacto</h2>
+                    
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+                    
+                    <label for="apellido">Apellido</label>
+                    <input type="text" id="apellido" name="apellido" placeholder="Apellido" required>
+                    
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Email" required>
+                    
+                    <!-- ficheros -->
+                    <label for="referencia">Adjuntar archivo de referencia (Opcional)</label>
+                    <input type="file" id="referencia" name="referencia">
+                    
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" placeholder="Describe tu idea aquí..."></textarea>
+                    
+                    <button title="Enviar formulario de contacto" type="submit">Enviar</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Video en WEBM con poster de respaldo y doble source -->
+        <video muted autoplay loop playsinline poster="/imagenes/index.mp4">
+            <source src="/imagenes/index.mp4" type="video/mp4">
+            Tu navegador no soporta la reproducción de este vídeo.
+        </video>
+        <div class="capa"></div>
+    </main>
+
+    <!-- === PIE DE PÁGINA === -->
+    <footer>
+        <div class="footer-content">
+            <p>Shirley Coimbra Dellien</p>
+            <p><a title="Enviar correo a Shirley" target="_blank" rel="noreferrer" href="mailto:shirleycoimbradellin@alumnos.cei.com">shirleycoimbradellin@alumnos.cei.com</a></p>
+            <p><a title="Llamar al teléfono de Shirley" target="_blank" rel="noreferrer" href="tel:+34646309629">+34 646 309 629</a></p>
+        </div>
+    </footer>
+    </body>
+    </html>

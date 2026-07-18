@@ -1,0 +1,564 @@
+/* VARIABLES para los colores*/
+:root {
+    --color-principal: #ffffff;
+    --color-fondo: #000000;
+    --color-oscuro-transparente: rgba(0, 0, 0, 0.8);
+    --color-oscuro-intenso: rgba(0, 0, 0, 0.85);
+    --color-oscuro-movil: rgba(0, 0, 0, 0.9);
+    --color-borde: #444444;
+    --color-hover-blanco: #e0e0e0;
+    --color-hover-transparente: rgba(255, 255, 255, 0.1);
+    --color-hover-foco: rgba(255, 255, 255, 0.2);
+}
+
+/* estilo base*/
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-fondo);
+}
+
+/* cabecera */
+nav {
+    position: relative;
+    z-index: 2;
+}
+
+nav ul li a {
+    color: var(--color-principal);
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    gap: 10rem;
+    align-content: space-between;
+    margin: 2em;
+}
+
+nav ul li {
+    color: var(--color-fondo);
+    font-family: "Smooch Sans", serif;
+    font-size: 22px;
+    list-style: none;
+}
+
+/* Portada principal */
+#bienvenida {
+    min-height: 100%;
+    position: relative;
+}
+
+.bienvenida {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.bienvenida h1 {
+    font-family: "Pochaevsk", sans-serif;
+    font-size: 70px;
+    color: var(--color-principal);
+    text-align: center;
+    margin: 15rem 0 0 0;
+}
+
+.bienvenida h2 {
+    font-family: "Pochaevsk", sans-serif;
+    font-size: 20px;
+    color: var(--color-principal);
+    text-align: center;
+    margin: 10px 0 0 0;
+}
+
+video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.capa {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--color-fondo);
+    opacity: 0.5;
+    mix-blend-mode: overlay;
+    z-index: 1;
+}
+
+/* Menú hamburguesa y botones de navegacion*/
+.abrir-menu {
+    display: none;
+    position: fixed;
+    top: 1rem;
+    right: 2rem;
+    font-size: 2rem;
+    background-color: transparent;
+    color: var(--color-principal);
+    border: none;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.cerrar {
+    display: none;
+    position: fixed;
+    top: 1.5rem;
+    right: 2rem;
+    font-size: 2.5rem;
+    background: none;
+    border: none;
+    color: var(--color-principal);
+    cursor: pointer;
+    z-index: 11;
+}
+
+/* Estilos para el Menu Desplegable */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    background-color: var(--color-oscuro-movil);
+    min-width: 150px;
+    top: -1rem;
+    left: -4rem;
+    z-index: 10;
+    border-radius: 5px;
+}
+
+.dropdown-menu li {
+    list-style: none;
+    text-align: left;
+}
+
+.dropdown-menu li a {
+    padding: 10px 20px;
+    display: block;
+    color: var(--color-principal);
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.dropdown-menu li a:hover {
+    background-color: var(--color-hover-transparente);
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* Seccion about me */
+.aboutme {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    gap: 15rem;
+    color: var(--color-principal);
+}
+
+.imagen-about {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+    margin: 0;
+}
+
+.texto {
+    flex: 1;
+    min-width: 300px;
+    max-width: 600px;
+}
+
+.aboutme h2 {
+    font-family: "Pochaevsk", sans-serif;
+    font-size: 2rem;
+    margin: 0 0 1.5rem 0;
+    color: var(--color-principal);
+}
+
+.aboutme p {
+    font-family: "Pochaevsk", sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin: 0 0 1.5rem 0;
+    color: var(--color-principal);
+}
+
+/* GALERÍA DE FOTOS Y LIGHTBOX */
+.galeria-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); 
+    grid-auto-rows: 320px;
+    grid-auto-flow: dense; /* Organiza huecos de manera tipo Tetris */
+    padding: 20px;
+    gap: 20px;
+    margin: 0 auto;
+    max-width: 1400px;
+}
+
+.galeria_item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    width: 100%;
+    height: 100%;
+}
+
+.galeria_img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease; 
+}
+
+/* Efecto Hover Suavizado */
+.galeria_item:hover .galeria_img {
+    transform: scale(1.05);
+}
+
+/* Lightbox de la Galeria */
+.lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-oscuro-movil);
+    justify-content: center;
+    align-items: center;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox-content {
+    position: relative;
+    max-width: 90%;
+    max-height: 90%;
+}
+
+.lightbox-img {
+    max-height: 80vh;
+    max-width: 90vw;
+    object-fit: contain;
+}
+
+.lightbox-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.lightbox-prev, .lightbox-next {
+    color: var(--color-principal);
+    font-size: 2rem;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 10px 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+}
+
+/* FORMULARIO DE CONTACTO */
+.contact-page {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-container {
+    position: relative;
+    z-index: 20; 
+    width: 100%;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+.formulario {
+    background-color: var(--color-oscuro-intenso);
+    padding: 2rem;
+    border-radius: 15px;
+    width: 100rem;
+    max-width: 600px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.formulario h2 {
+    color: var(--color-principal);
+    font-family: "Pochaevsk", sans-serif;
+    font-size: 2.5rem;
+    margin: 0 0 2rem 0;
+    text-align: center;
+}
+
+.formulario label {
+    display: block;
+    color: var(--color-principal);
+    font-family: "Smooch Sans", serif;
+    font-size: 1.3rem;
+    margin: 0 0 0.5rem 0;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 1rem;
+    margin: 0 0 1.5rem 0;
+    border-radius: 8px;
+    border: 2px solid var(--color-borde);
+    background-color: var(--color-hover-transparente);
+    color: var(--color-principal);
+    font-family: "Smooch Sans", serif;
+    font-size: 1.1rem;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+    outline: none;
+    border-color: var(--color-principal);
+    background-color: var(--color-hover-foco);
+}
+
+.formulario textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.formulario button {
+    width: 100%;
+    padding: 1.2rem;
+    background-color: var(--color-principal);
+    color: var(--color-fondo);
+    border: none;
+    border-radius: 8px;
+    font-family: "Pochaevsk", sans-serif;
+    font-size: 1.3rem;
+    cursor: pointer;
+    margin: 1rem 0 0 0;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.formulario button:hover {
+    background-color: var(--color-hover-blanco);
+    transform: translateY(-2px);
+}
+
+/* SECCIÓN DE TRABAJO / PRECIOS (TARIFAS) */
+.price-1, .price-2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem;
+    gap: 4rem;
+    color: var(--color-principal);
+    margin: 0 0 3rem 0;
+    max-width: 1400px;
+    margin-inline: auto;
+}
+
+.price-1 { flex-direction: row; }
+.price-2 { flex-direction: row-reverse; }
+
+.price-1 img, .price-2 img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.price-content {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+}
+
+.price-1 h2, .price-2 h2 {
+    font-family: "Pochaevsk", sans-serif;
+    font-size: 3.5rem;
+    color: var(--color-principal);
+    margin: 0 0 1rem 0;
+}
+
+.price-1 p, .price-2 p {
+    font-family: "Pochaevsk", sans-serif;
+    font-size: 1.8rem;
+    line-height: 1.6;
+    margin: 0 0 1.5rem 0;
+}
+
+.price-1 ul, .price-2 ul {
+    list-style: none;
+}
+
+.price-1 ul li, .price-2 ul li {
+    font-family: "Pochaevsk", sans-serif;
+    font-size: 1.3rem;
+    line-height: 1.6;
+    margin: 0 0 1rem 0;
+}
+
+/* PIE DE PÁGINA (FOOTER) */
+footer {
+    background-color: var(--color-oscuro-transparente);
+    color: var(--color-principal);
+    padding: 1.5rem 0;
+    text-align: center;
+    font-family: "Pochaevsk", sans-serif;
+    position: relative;
+    z-index: 10;
+    margin: 1rem 0 0 0;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+footer p {
+    margin: 0.5rem 0;
+    font-size: 1.1rem;
+}
+
+footer a {
+    color: var(--color-principal);
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+footer a:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+/* MEDIA QUERIES (DISEÑO RESPONSIVO GENERAL)*/
+@media screen and (max-width: 1024px) {
+    nav ul { gap: 5rem; }
+    .bienvenida h1 { font-size: 50px; margin: 13rem 0 0 0; }
+    .bienvenida h2 { font-size: 18px; margin: 8px 0 0 0; }
+    .aboutme { flex-direction: row; }
+    .imagen-about { max-width: 400px; }
+    .aboutme h2 { font-size: 18px; }
+    .aboutme p { font-size: 1.1rem; }
+}
+
+@media screen and (max-width: 768px) {
+    .abrir-menu { display: block; }
+    .nav {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: var(--color-oscuro-movil);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        transition: transform 0.3s ease;
+    }
+    .nav.visible { display: flex; z-index: 99; }
+    .nav-list { flex-direction: column; gap: 2rem; align-items: center; }
+    .nav-list li { font-size: 1.5rem; }
+    .aboutme { flex-direction: column; text-align: center; }
+    .imagen-about { max-width: 350px; }
+    .aboutme h2 { text-align: center; margin: 0 0 1rem 0; }
+    .aboutme p { text-align: center; font-size: 1rem; }
+    .form-container { padding: 0.5rem; align-items: flex-start; }
+    .formulario { padding: 1rem; margin: 0.5rem; width: 30rem; }
+    .formulario h2 { font-size: 1.5rem; margin: 0 0 1rem 0; }
+    .price-1, .price-2 { flex-direction: column; gap: 1.5rem; padding: 1.5rem; }
+    .price-1 h2, .price-2 h2 { font-size: 1.8rem; }
+    .price-1 p, .price-2 p, .price-1 ul li, .price-2 ul li { font-size: 1.1rem; }
+}
+
+@media screen and (max-width: 480px) {
+    .bienvenida h1 { font-size: 30px; margin: 10rem 0 0 0; padding: 0 1em; }
+    .bienvenida h2 { font-size: 14px; padding: 0 1em; }
+    .nav-list li { font-size: 18px; }
+    .imagen-about { max-width: 280px; }
+    .aboutme h2 { font-size: 1.4rem; }
+    .aboutme p { font-size: 0.9rem; }
+    .formulario { width: 20rem; }
+    .price-1, .price-2 { padding: 1rem; gap: 1rem; }
+    .price-1 h2, .price-2 h2 { font-size: 1.6rem; }
+    .price-1 p, .price-2 p, .price-1 ul li, .price-2 ul li { font-size: 1rem; }
+}
+
+/* MEDIA QUERIES COMPLEMENTARIAS */
+@media screen and (min-width: 769px) {
+    /* Algunas fotos destacadas*/
+    .galeria_item:nth-child(1) {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+    .galeria_item:nth-child(5) {
+        grid-column: span 2;
+    }
+    
+    /* las imágenes verticales toman el doble de alto evitando vacíos */
+    .galeria_item--vertical {
+        grid-row: span 2;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .galeria-container {
+        grid-template-columns: repeat(4, 1fr);
+        grid-auto-rows: 350px;
+    }
+    .galeria_item:nth-child(1) {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+    .galeria_item:nth-child(7) {
+        grid-column: span 2;
+    }
+    
+    /* En monitores de escritorio mantiene el formato estilizado e impecable */
+    .galeria_item--vertical {
+        grid-row: span 2;
+        grid-column: span 1;
+    }
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/css/index.css">
+        <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Dancing+Script:wght@400..700&family=Great+Vibes&family=Pochaevsk&family=Satisfy&family=Smooch+Sans:wght@100..900&display=swap" rel="stylesheet">
+        <script defer src="/js/index.js"></script>
+    </head>
+<body>
+    <header>
+        <div class="encabezado" id="encabezado">
+            <button title="Abrir menú de navegación" class="abrir-menu" id="abrir">☰</button>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="/index.html" title="Volver al inicio">Inicio</a></li>
+                    <li><a href="/html/aboutme.html" title="Saber más sobre mí">About me</a></li>
+                    <li class="dropdown">
+                        <a href="/html/photos.html" class="dropbtn" title="Galería de fotos principal">Photos</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="/html/retratos.html" title="Categoría de Retratos activa">Retratos</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="/html/price.html" title="Ver tarifas y precios">Price</a></li>
+                    <li><a href="/html/contact.html" title="Ir al formulario de contacto">Contact me</a></li>
+                </ul>
+            </nav>
+            <button title="Cerrar menú de navegación" class="cerrar" id="cerrar">X</button>
+        </div>
+    </header>
+
+    <!-- === GALERIA === -->
+    <main>
+        <section class="galeria-container">
+            <div class="galeria_item" role="button" tabindex="0" title="Ver retrato completo">
+                <picture>
+                    <source srcset="/imagenes/img3.jpg" type="image/jpeg">
+                    <img loading="lazy" src="/imagenes/img3.jpg" class="galeria_img" alt="Retrato artístico">
+                </picture>
+            </div>
+            <div class="galeria_item" role="button" tabindex="0" title="Ver retrato completo">
+                <picture>
+                    <source srcset="/imagenes/img5.jpg" type="image/jpeg">
+                    <img loading="lazy" src="/imagenes/img5.jpg" class="galeria_img" alt="Retrato en primer plano">
+                </picture>
+            </div>
+            <div class="galeria_item" role="button" tabindex="0" title="Ver retrato completo">
+                <picture>
+                    <source srcset="/imagenes/img9.jpg" type="image/jpeg">
+                    <img loading="lazy" src="/imagenes/img9.jpg" class="galeria_img" alt="Retrato en exterior con bokeh">
+                </picture>
+            </div>
+            <div class="galeria_item" role="button" tabindex="0" title="Ver retrato completo">
+                <picture>
+                    <source srcset="/imagenes/img10.jpg" type="image/jpeg">
+                    <img loading="lazy" src="/imagenes/img10.jpg" class="galeria_img" alt="Retrato de estudio en blanco y negro">
+                </picture>
+            </div>
+            <div class="galeria_item" role="button" tabindex="0" title="Ver retrato completo">
+                <picture>
+                    <source srcset="/imagenes/img14.jpg" type="image/jpeg">
+                    <img loading="lazy" src="/imagenes/img14.jpg" class="galeria_img" alt="Retrato expresivo conceptual">
+                </picture>
+            </div>
+            <div class="galeria_item" role="button" tabindex="0" title="Ver retrato completo">
+                <picture>
+                    <source srcset="/imagenes/img15.jpg" type="image/jpeg">
+                    <img loading="lazy" src="/imagenes/img15.jpg" class="galeria_img" alt="Retrato con iluminación cinematográfica">
+                </picture>
+            </div>
+            <div class="galeria_item" role="button" tabindex="0" title="Ver retrato completo">
+                <picture>
+                    <source srcset="/imagenes/img16.jpg" type="image/jpeg">
+                    <img loading="lazy" src="/imagenes/img16.jpg" class="galeria_img" alt="Retrato urbano minimalista">
+                </picture>
+            </div>
+            <div class="galeria_item" role="button" tabindex="0" title="Ver retrato completo">
+                <picture>
+                    <source srcset="/imagenes/img17.jpg" type="image/jpeg">
+                    <img loading="lazy" src="/imagenes/img17.jpg" class="galeria_img" alt="Retrato espontáneo al aire libre">
+                </picture>
+            </div>
+            <div class="galeria_item" role="button" tabindex="0" title="Ver retrato completo">
+                <picture>
+                    <source srcset="/imagenes/img18.jpg" type="image/jpeg">
+                    <img loading="lazy" src="/imagenes/img18.jpg" class="galeria_img" alt="Retrato con enfoque en la mirada">
+                </picture>
+            </div>
+        </section>
+    </main>
+
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <img loading="lazy" class="lightbox-img" id="lightboxImage" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1' height='1'></svg>" alt="Visualización ampliada del retrato">
+            <div class="lightbox-nav">
+                <button title="Imagen anterior" class="lightbox-prev" id="lightboxPrev">❮</button>
+                <button title="Siguiente imagen" class="lightbox-next" id="lightboxNext">❯</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- === PIE DE PÁGINA === -->
+    <footer>
+        <div class="footer-content">
+            <p>Shirley Coimbra Dellien</p>
+            <p><a title="Enviar un correo electrónico externo de contacto" target="_blank" rel="noreferrer" href="mailto:shirleycoimbradellin@alumnos.cei.com">shirleycoimbradellin@alumnos.cei.com</a></p>
+            <p><a title="Llamar al teléfono de contacto móvil" target="_blank" rel="noreferrer" href="tel:+34646309629">+34 646 309 629</a></p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Sobre Mí - Shirley Coimbra Fotografía</title>
+        <meta name="description" content="Conoce a Shirley Coimbra, fotógrafa artística graduada en Ciencias Gastronómicas. Descubre su trayectoria y pasión por capturar momentos artísticos.">
+        <link rel="stylesheet" href="/css/index.css">
+        <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Dancing+Script:wght@400..700&family=Great+Vibes&family=Pochaevsk&family=Satisfy&family=Smooch+Sans:wght@100..900&display=swap" rel="stylesheet">
+        <script defer src="/js/index.js"></script>
+    </head>
+    <body>
+        <!-- === MENÚ DE NAVEGACIÓN === -->
+        <header>
+            <div class="encabezado" id="encabezado">
+                <!-- Botón del menú hamburguesa para móviles -->
+                <button title="Abrir menú de navegación" class="abrir-menu" id="abrir">☰</button>
+                <nav class="nav" id="nav">
+                    <!-- Lista de navegación -->
+                    <ul class="nav-list">
+                        <li><a href="/index.html" title="Ir a la página de inicio">Inicio</a></li>
+                        <li><a href="/html/aboutme.html" title="Conoce más sobre Shirley">About me</a></li>
+                        <li class="dropdown">
+                            <a href="/html/photos.html" class="dropbtn" title="Ver galería de fotos">Photos</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="/html/retratos.html" title="Ver fotos de retratos">Retratos</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="/html/price.html" title="Ver tarifas de fotografía">Price</a></li>
+                        <li><a href="/html/contact.html" title="Contacta conmigo">Contact me</a></li>
+                    </ul>
+                </nav>
+                <button title="Cerrar menú de navegación" class="cerrar" id="cerrar">X</button>
+            </div>
+        </header>
+
+        <!-- === CONTENIDO PRINCIPAL === -->
+        <main>
+            <!-- Sección 'About Me'  -->
+            <section class="aboutme">
+                
+                <!-- Etiqueta picture para carga de imágenes en formato optimizado -->
+                <picture>
+                    <source srcset="/imagenes/imagenmia.jpg" type="image/jpeg">
+                    <img loading="lazy" class="imagen-about" src="/imagenes/imagenmia.jpg" alt="Retrato fotográfico de Shirley Coimbra">
+                </picture>
+                
+                <!-- Bloque de contenido de texto semántico -->
+                <article class="texto">
+                    <h2>Mi nombre es Shirley Coimbra Dellien</h2>
+                    <p>Soy graduada de la carrera de Ciencias Gastronómicas en la Universidad de Valencia, pero desde muy pequeña me ha llamado el mundo artístico. A los 16 años mi tío me regaló una cámara Canon 1300D y desde entonces he estado haciendo fotos y aprendiendo de manera autodidacta, compaginándolo con mis otros estudios.</p>
+                    <p>Mi cámara me ha permitido aprender y mejorar mi habilidad para tomar fotos, y a través de ella he conseguido conocer a muchos artistas y creadores de arte, que me han inspirado y me han ayudado a mejorar mi arte.</p>
+                </article>
+                
+            </section>
+        </main>
+
+        <!-- === PIE DE PÁGINA === -->
+        <footer>
+            <div class="footer-content">
+                <p>Shirley Coimbra Dellien</p>
+                <!-- Enlaces externos con target="_blank", rel="noreferrer" y atributo title -->
+                <p><a title="Enviar un correo a Shirley" target="_blank" rel="noreferrer" href="mailto:shirleycoimbradellin@alumnos.cei.com">shirleycoimbradellin@alumnos.cei.com</a></p>
+                <p><a title="Llamar al teléfono de Shirley" target="_blank" rel="noreferrer" href="tel:+34646309629">+34 646 309 629</a></p>
+            </div>
+        </footer>
+    </body>
+</html>

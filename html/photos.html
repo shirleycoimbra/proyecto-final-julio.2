@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/css/index.css">
+        <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Dancing+Script:wght@400..700&family=Great+Vibes&family=Pochaevsk&family=Satisfy&family=Smooch+Sans:wght@100..900&display=swap" rel="stylesheet">
+        <script defer src="/js/index.js"></script>
+    </head>
+<body>
+    <header>
+        <div class="encabezado" id="encabezado">
+            <button title="Abrir menú" class="abrir-menu" id="abrir">☰</button>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="/index.html">Inicio</a></li>
+                    <li><a href="/html/aboutme.html">About me</a></li>
+                    <li class="dropdown">
+                        <a href="/html/photos.html" class="dropbtn">Photos</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="/html/retratos.html">Retratos</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="/html/price.html">Price</a></li>
+                    <li><a href="/html/contact.html">Contact me</a></li>
+                </ul>
+            </nav>
+            <button title="Cerrar menú" class="cerrar" id="cerrar">X</button>
+        </div>
+    </header>
+    <main>
+        <div class="galeria-container">
+            <div class="galeria_item">
+                <img loading="lazy" src="/imagenes/img1.jpg" class="galeria_img" alt="imagenes">
+            </div>
+            <div class="galeria_item">
+                <img loading="lazy" src="/imagenes/img2.jpg" class="galeria_img" alt="imagenes">
+            </div>
+            <div class="galeria_item">
+                <img loading="lazy"src="/imagenes/img4.jpg" class="galeria_img" alt="imagenes">
+            </div>
+            <div class="galeria_item">
+                <img loading="lazy" src="/imagenes/img6.jpg" class="galeria_img" alt="imagenes">
+            </div>
+            <div class="galeria_item">
+                <img loading="lazy" src="/imagenes/img7.jpg" class="galeria_img" alt="imagenes">
+            </div>
+            <div class="galeria_item">
+                <img loading="lazy" src="/imagenes/img8.jpg" class="galeria_img" alt="imagenes">
+            </div>
+            <div class="galeria_item">
+                <img loading="lazy" src="/imagenes/img11.jpg" class="galeria_img" alt="imagenes">
+            </div>
+            <div class="galeria_item">
+                <img loading="lazy" src="/imagenes/img12.jpg" class="galeria_img" alt="imagenes">
+            </div>
+            <div class="galeria_item">
+                <img loading="lazy" src="/imagenes/img13.jpg" class="galeria_img" alt="imagenes">
+            </div>
+        </div>
+    </main>
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <img loading="lazy" class="lightbox-img" id="lightboxImage" src="#" alt="imagen de lightbox">
+            <div class="lightbox-nav">
+                <button title="Anterior" class="lightbox-prev" id="lightboxPrev">❮</button>
+                <button title="Siguiente" class="lightbox-next" id="lightboxNext">❯</button>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="footer-content">
+            <p>Shirley Coimbra Dellien</p>
+            <p><a title="Email" target="_blank" href="mailto:shirleycoimbradellin@alumnos.cei.com">shirleycoimbradellin@alumnos.cei.com</a></p>
+            <p><a title="Teléfono" target="_blank" href="tel:+34646309629">+34 646 309 629</a></p>
+        </div>
+    </footer>
+</body>
